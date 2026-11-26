@@ -15,8 +15,6 @@ const module: NitroModule | LegacyNitroModule = {
     ]
     let pluginModuleId: string = `${runtimeModuleBase}/plugins`;
 
-    nitro.logger.warn(inlineModules)
-
     if (isLegacy(nitro)) {
       pluginModuleId += "/legacyLogger";
 

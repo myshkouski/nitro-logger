@@ -1,0 +1,38 @@
+{
+  "name": "nitro-logger",
+  "version": "0.0.1",
+  "private": true,
+  "description": "HTTP request logging module for Nitro and Nitropack",
+  "files": [
+    "dist"
+  ],
+  "type": "module",
+  "exports": {
+    ".": "./dist/index.mjs",
+    "./runtime/plugins/*": "./dist/runtime/plugins/*.mjs",
+    "./package.json": "./package.json"
+  },
+  "imports": {
+    "#pkg": "./package.json"
+  },
+  "scripts": {
+    "dev": "tsdown --watch",
+    "prepack": "tsdown",
+    "playground:legacy": "nitropack dev playground/legacy",
+    "playground": "nitro dev playground/next"
+  },
+  "dependencies": {
+    "consola": "^3.4.2"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "tsdown": "^0.23.7",
+    "typescript": "^7.0.2"
+  },
+  "peerDependencies": {
+    "h3": "^1.0.0",
+    "nitro": ">=3.0.260903-beta",
+    "nitropack": "^2.0.0"
+  },
+  "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975"
+}

@@ -1,0 +1,19 @@
+{
+  "name": "next",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "nitro dev",
+    "build": "nitro build",
+    "preview": "nitro preview"
+  },
+  "dependencies": {
+    "nitro": "^3.0.261103-rc",
+    "nitro-logger": "workspace:*"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.10",
+    "rolldown": "^1.3.3",
+    "typescript": "^7.0.2"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "name": "nitropack-app",
+  "private": true,
+  "scripts": {
+    "dev": "nitropack dev",
+    "dev:prepare": "nitropack prepare"
+  },
+  "dependencies": {
+    "nitro-logger": "workspace:*"
+  },
+  "devDependencies": {
+    "h3": "^1.15.4",
+    "nitropack": "^2.12.4"
+  }
+}

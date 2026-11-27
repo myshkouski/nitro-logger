@@ -7,13 +7,13 @@
     "dist"
   ],
   "type": "module",
+  "imports": {
+    "#pkg": "./package.json"
+  },
   "exports": {
     ".": "./dist/index.mjs",
     "./runtime/plugins/*": "./dist/runtime/plugins/*.mjs",
     "./package.json": "./package.json"
-  },
-  "imports": {
-    "#pkg": "./package.json"
   },
   "scripts": {
     "dev": "tsdown --watch",
@@ -26,6 +26,8 @@
   },
   "devDependencies": {
     "@types/node": "^26.6.10",
+    "oxfmt": "^0.80.0",
+    "oxlint": "^1.95.0",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2"
   },

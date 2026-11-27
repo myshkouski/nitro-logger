@@ -65,15 +65,15 @@ export default defineConfig({
 
 ## Log format
 
-| Field       | Source                          |
-| ----------- | ------------------------------- |
-| IP          | `getRequestIP` (`x-forwarded-for` when `logger.proxy` is enabled) |
-| Time        | Local time, `en-US`, 24h, with timezone |
-| Request     | `METHOD URL HTTP/VERSION`       |
-| Status      | Response status code            |
-| Bytes       | `content-length` response header |
-| Referer     | `referer` request header        |
-| User agent  | `user-agent` request header     |
+| Field      | Source                                                            |
+| ---------- | ----------------------------------------------------------------- |
+| IP         | `getRequestIP` (`x-forwarded-for` when `logger.proxy` is enabled) |
+| Time       | Local time, `en-US`, 24h, with timezone                           |
+| Request    | `METHOD URL HTTP/VERSION`                                         |
+| Status     | Response status code                                              |
+| Bytes      | `content-length` response header                                  |
+| Referer    | `referer` request header                                          |
+| User agent | `user-agent` request header                                       |
 
 Missing values fall back to `-` (or `0` for bytes).
 

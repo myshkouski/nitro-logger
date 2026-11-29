@@ -3,7 +3,8 @@ packages:
 
 allowBuilds:
   esbuild: false
-
 permissions:
+  lefthook:
+    build: true
   tsdown:
     skills: false

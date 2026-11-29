@@ -17,6 +17,10 @@
   },
   "scripts": {
     "dev": "tsdown --watch",
+    "fmt": "oxfmt",
+    "fmt:check": "oxfmt --check",
+    "lint": "oxlint",
+    "lint:fix": "oxlint --fix",
     "prepack": "tsdown",
     "playground:legacy": "nitropack dev playground/legacy",
     "playground": "nitro dev playground/next"

@@ -28,7 +28,7 @@ jobs:
       - run: pnpm prepack
       - run: pnpm lint
       - run: pnpm fmt:check
-      # - run: pnpm test:coverage
+      - run: pnpm test:coverage
       - uses: codecov/codecov-action@v7
         with:
           use_oidc: true

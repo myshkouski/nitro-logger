@@ -7,9 +7,13 @@ export default defineConfig({
       "runtime/plugins/*": "./src/runtime/plugins/*",
     },
   ],
-  dts: true,
+  dts: {
+    typecheck: true,
+  },
   sourcemap: true,
   clean: true,
   unbundle: true,
-  // unused: true,
+  unused: true,
+  attw: true,
+  publint: true,
 });

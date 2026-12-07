@@ -29,12 +29,15 @@
     "consola": "^3.4.2"
   },
   "devDependencies": {
+    "@arethetypeswrong/core": "^0.18.5",
     "@types/node": "^26.6.11",
     "lefthook": "^2.3.1",
     "oxfmt": "^0.80.0",
     "oxlint": "^1.96.0",
+    "publint": "^0.3.25",
     "tsdown": "^0.23.8",
-    "typescript": "^7.0.2"
+    "typescript": "^7.0.2",
+    "unplugin-unused": "^0.6.0"
   },
   "peerDependencies": {
     "h3": "^1.0.0",

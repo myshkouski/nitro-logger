@@ -30,7 +30,7 @@ function createEventLog(event: H3Event) {
   const { forwardedHeaders } = getLoggerConfig(useRuntimeConfig());
   const ip = getRequestIP(event, { xForwardedFor: forwardedHeaders }) || "-";
   const httpVersion = event.node?.req.httpVersion || "1.1";
-  const status = getResponseStatus(event) || 200;
+  const status = getResponseStatus(event);
   const bytesSent = [getResponseHeader(event, "content-length")].flat().at(0) || 0;
   const referer = getRequestHeader(event, "referer") || "-";
   const userAgent = getRequestHeader(event, "user-agent") || "-";

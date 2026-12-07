@@ -1,5 +1,5 @@
 import { definePlugin } from "nitro";
-import { getRequestIP, type HTTPEvent } from "nitro/h3";
+import { getRequestIP, getRequestURL, type HTTPEvent } from "nitro/h3";
 import { useRuntimeConfig } from "nitro/runtime-config";
 import { getLoggerConfig } from "../utils/getLoggerConfig";
 import { getLogString } from "../utils/getLogString";
@@ -17,6 +17,10 @@ function createEventLog(event: HTTPEvent, response: Response) {
   const { forwardedHeaders } = getLoggerConfig(useRuntimeConfig());
 
   const ip = getRequestIP(event, { xForwardedFor: forwardedHeaders }) || "-";
+  const url = getRequestURL(event, {
+    xForwardedHost: forwardedHeaders,
+    xForwardedProto: forwardedHeaders,
+  });
   const httpVersion = event.req.runtime?.node?.req.httpVersion || "1.1";
   const status = response.status;
   const bytesSent = response.headers.get("content-length") || "0";
@@ -26,7 +30,7 @@ function createEventLog(event: HTTPEvent, response: Response) {
   return getLogString({
     ip,
     method: event.req.method,
-    url: event.req.url,
+    url: url.pathname + url.search,
     httpVersion,
     status,
     bytesSent,

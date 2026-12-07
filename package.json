@@ -3,6 +3,12 @@
   "version": "0.0.2",
   "private": false,
   "description": "HTTP request logging module for Nitro and Nitropack",
+  "license": "MIT",
+  "author": "Alexei Myshkouski <alexeimyshkouski@gmail.com>",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/myshkouski/nitro-logger.git"
+  },
   "files": [
     "dist"
   ],

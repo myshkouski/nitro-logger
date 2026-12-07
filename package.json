@@ -1,7 +1,7 @@
 {
   "name": "nitro-logger",
   "version": "0.0.2",
-  "private": true,
+  "private": false,
   "description": "HTTP request logging module for Nitro and Nitropack",
   "files": [
     "dist"

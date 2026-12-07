@@ -1,6 +1,6 @@
 {
   "name": "nitro-logger",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "private": true,
   "description": "HTTP request logging module for Nitro and Nitropack",
   "files": [
@@ -34,6 +34,7 @@
     "@arethetypeswrong/core": "^0.18.5",
     "@types/node": "^26.6.11",
     "@vitest/coverage-v8": "^5.1.2",
+    "changelogen": "^0.6.2",
     "lefthook": "^2.3.1",
     "oxfmt": "^0.82.0",
     "oxlint": "^1.96.0",

@@ -1,5 +1,10 @@
 # nitro-logger
 
+[![npm version](https://img.shields.io/npm/v/nitro-logger.svg)](https://npmjs.com/package/nitro-logger)
+[![Build Status](https://github.com/myshkouski/nitro-logger/actions/workflows/ci.yml/badge.svg)](https://github.com/myshkouski/nitro-logger/actions/workflows/ci.yml)
+[![codecov](https://codecov.io/github/myshkouski/nitro-logger/graph/badge.svg?token=NDSOY32ZB5)](https://codecov.io/github/myshkouski/nitro-logger)
+[![License](https://img.shields.io/github/license/myshkouski/nitro-logger.svg)](https://github.com/myshkouski/nitro-logger/blob/main/LICENSE)
+
 HTTP request logging module for [Nitro](https://nitro.build) and [Nitropack](https://nitropack.dev).
 
 Logs every incoming request in an Apache-style, colorized line via [consola](https://github.com/unjs/consola).
